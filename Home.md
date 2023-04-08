@@ -16,3 +16,19 @@ Password for user postgres:
 psql (15.2)
 Type "help" for help.
 ```
+
+# How to show the list of databases?
+
+Typing command below in the psql mode.
+
+```shell
+postgres=# \l
+```
+
+# How to connect to specific database?
+
+Typing command below in the psql mode.
+
+```shell
+postgres=# \c {some_database_name}
+```
